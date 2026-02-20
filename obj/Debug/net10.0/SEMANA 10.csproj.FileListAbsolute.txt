@@ -1,0 +1,14 @@
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\SEMANA 10\bin\Debug\net10.0\SEMANA 10.exe
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\SEMANA 10\bin\Debug\net10.0\SEMANA 10.deps.json
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\SEMANA 10\bin\Debug\net10.0\SEMANA 10.runtimeconfig.json
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\SEMANA 10\bin\Debug\net10.0\SEMANA 10.dll
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\SEMANA 10\bin\Debug\net10.0\SEMANA 10.pdb
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\SEMANA 10\obj\Debug\net10.0\SEMANA 10.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\SEMANA 10\obj\Debug\net10.0\SEMANA 10.AssemblyInfoInputs.cache
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\SEMANA 10\obj\Debug\net10.0\SEMANA 10.AssemblyInfo.cs
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\SEMANA 10\obj\Debug\net10.0\SEMANA 10.csproj.CoreCompileInputs.cache
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\SEMANA 10\obj\Debug\net10.0\SEMANA 10.dll
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\SEMANA 10\obj\Debug\net10.0\refint\SEMANA 10.dll
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\SEMANA 10\obj\Debug\net10.0\SEMANA 10.pdb
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\SEMANA 10\obj\Debug\net10.0\SEMANA 10.genruntimeconfig.cache
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\SEMANA 10\obj\Debug\net10.0\ref\SEMANA 10.dll
